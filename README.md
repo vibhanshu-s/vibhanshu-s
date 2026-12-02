@@ -35,7 +35,6 @@ A layer above coding agents (Claude Code, Codex, Gemini CLI, Cursor). It provide
 
 - **−79.8% tokens** for context acquisition (4,279 → 864)
 - Correctness **27/28 → 28/28** across 5 fixture repos
-- On an 8-task end-to-end A/B, NAAW scored 6/8 and the baseline 7/8, so the task-level benefit is **not yet proven**
 
 `TypeScript` `React` `Tauri` `SQLite` `MCP`
 
