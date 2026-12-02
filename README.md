@@ -135,7 +135,7 @@ A Chromium extension and FastAPI service that check news against retrieved evide
 
 ### 🏆 Highlights
 
-- **Codeforces** Specialist (1403) · **HackerRank** 5★ Problem Solving · **LeetCode** 250+ solved
+- **HackerRank** 5★ Problem Solving · **LeetCode** 250+ solved
 - **Kaggle**: feature engineering, CV, and ensembles across scientific ML, medical imaging, and tabular tasks
 - Finalist in multiple college hackathons
 - Certifications: **Machine Learning Specialization** (Stanford / Andrew Ng) · **PBEL Generative AI** (IBM)
