@@ -55,8 +55,8 @@ Screens images and videos for facial-manipulation signals by fusing EfficientNet
 </td>
 <td width="33%" valign="top">
 
-#### 📰 Record
-**Multilingual news verification** · *private repo*
+#### 📰 [Record](https://github.com/vibhanshu-s/record-news)
+**Multilingual news verification**
 
 A Chromium extension and FastAPI service that check news against retrieved evidence. Answers come with exact quoted citations, and each user's check history stays private.
 
@@ -129,15 +129,6 @@ A Chromium extension and FastAPI service that check news against retrieved evide
 <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-
----
-
-### 🏆 Highlights
-
-- **HackerRank** 5★ Problem Solving · **LeetCode** 250+ solved
-- **Kaggle**: feature engineering, CV, and ensembles across scientific ML, medical imaging, and tabular tasks
-- Finalist in multiple college hackathons
-- Certifications: **Machine Learning Specialization** (Stanford / Andrew Ng) · **PBEL Generative AI** (IBM)
 
 ---
 
