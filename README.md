@@ -92,6 +92,9 @@ A Chromium extension and FastAPI service that check news against retrieved evide
 <!-- MERGED-PRS:START -->
 | Repo | PR | Merged |
 | --- | --- | --- |
+| [dagster-io/dagster](https://github.com/dagster-io/dagster) | [[dagster-dbt] Depend on sqlglot[c]>=29 instead of the deprecated sqlglot[rs]](https://github.com/dagster-io/dagster/pull/34457) | 2026-12-03 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | [fix(python): skip null texts when reranking with a cross encoder](https://github.com/lancedb/lancedb/pull/5365) | 2026-12-02 |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb) | [fix(python): skip null and empty texts in Gemini text embeddings](https://github.com/lancedb/lancedb/pull/5369) | 2026-12-02 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | [fix(python): skip null texts when reranking with watsonx.ai](https://github.com/lancedb/lancedb/pull/5337) | 2026-12-01 |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb) | [fix(python): skip null texts when reranking with VoyageAI](https://github.com/lancedb/lancedb/pull/5336) | 2026-12-01 |
 | [deepset-ai/haystack-core-integrations](https://github.com/deepset-ai/haystack-core-integrations) | [fix(faiss): raise on repeated IDs within a batch under DuplicatePolicy.FAIL](https://github.com/deepset-ai/haystack-core-integrations/pull/4332) | 2026-11-30 |
